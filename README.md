@@ -1,21 +1,74 @@
-## Olá! Eu sou o Nalberth <img alt="maozinha" width="28" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif">
-
-- 🌱 Sei construir aplicações __Web__ utilizando: _ReactJs_, _TailwindCSS_, _TypeScript_, _NodeJS_, Integração com DBs relacionais ...
-- 👨‍🏫 Estudando desenvolvimento __Mobile__ com _React Native_ e integração ao _Supabase_ ...
-- 🚀 Meu objetivo é me tornar desenvolvedor __Web/Mobile__ _full-stack_ ...
-
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=nalbertc&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=NalbertC&layout=compact&langs_count=7&theme=tokyonight"/>
+  <img src="./assets/banner.svg" width="100%" alt="Nalberth — Backend Developer" />
 </div>
 
-### Tecnologias dominadas: 
+**Open to opportunities** · Information Systems Student · Brazil
 
-<div style="display: inline_block">
-  <img align="center" alt="Nalberth-Ts" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg"> <img align="center" alt="Nalberth-react" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" /> <img align="center" alt="Nalberth-tailwind" height="50"  width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" /> <img align="center" alt="Nalberth-node" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-</div>
+## About
 
+Desenvolvedor de software com foco em **Backend**, desenvolvimento de APIs e arquitetura de aplicações. Estudante de Sistemas de Informação, com experiência prática adquirida por meio de projetos pessoais.
 
-    
-   ## 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Courier&color=00D400FD&vCenter=true&lines=Obrigado+pela+visita+%F0%9F%91%8D)](https://git.io/typing-svg)
+Minha stack principal é **Node.js, TypeScript e React**. Tenho interesse na construção de sistemas eficientes, seguros e de fácil manutenção, explorando também inteligência artificial, infraestrutura e integração de serviços.
+
+## Technical Stack
+
+<sub>CORE TECHNOLOGIES</sub>
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="40" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40" />
+</p>
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | TypeScript, JavaScript, Python, SQL |
+| Backend | Node.js, FastAPI, REST APIs |
+| Frontend & Mobile | React, React Native, Tailwind CSS |
+| Database | PostgreSQL, SQLite, Supabase, Prisma ORM |
+| Infrastructure & Tools | Docker, Linux, Git, GitHub |
+| Architecture | MVC, JWT, modular applications |
+
+## Engineering Focus
+
+**01 — Backend Engineering**  
+Desenvolvimento de APIs, autenticação, regras de negócio e integração de serviços.
+
+**02 — Software Architecture**  
+Organização de código, modularidade, separação de responsabilidades e manutenção.
+
+**03 — Data & Infrastructure**  
+Modelagem de dados, persistência, containerização e ambientes Linux.
+
+## Selected Projects
+
+<!-- Adicione seus projetos reais abaixo. Exemplo:
+### [Nome do projeto](URL_REAL_DO_REPOSITORIO)
+Descreva o problema solucionado, as funcionalidades implementadas e as principais decisões técnicas.
+
+**Stack:** Node.js · TypeScript · PostgreSQL
+-->
+
+Explore meus [repositórios públicos](https://github.com/NalbertC?tab=repositories) para conhecer meus projetos e estudos.
+
+## Currently Exploring
+
+Artificial Intelligence · Vector Databases · Software Architecture · Python & FastAPI
+
+## Education
+
+**Information Systems**  
+Graduação em Sistemas de Informação — Em andamento
+
+## GitHub Activity
+
+[View contributions and activity](https://github.com/NalbertC#contribution-graph)
+
+<!-- O gráfico nativo do GitHub já aparece no perfil. Evitamos duplicá-lo com widgets externos. -->
+
+---
+
+**Connect with me** · [GitHub](https://github.com/NalbertC)
+<!-- Adicione seus links reais de LinkedIn e e-mail aqui quando estiverem disponíveis. -->
