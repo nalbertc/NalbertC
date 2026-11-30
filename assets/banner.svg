@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 275" role="img" aria-labelledby="title desc">
+  <title id="title">Nalberth — Backend Developer</title>
+  <desc id="desc">Minimal blue and graphite banner, with a subtle abstract technical grid.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141b26"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <pattern id="grid" width="41" height="44" patternUnits="userSpaceOnUse"><path d="M41 0H0V44" fill="none" stroke="#293547" stroke-width="1"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#141b26"/><stop offset="1" stop-color="#141b26" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1000" height="275" rx="9" fill="url(#bg)"/>
+  <rect x="675" width="325" height="275" fill="url(#grid)" opacity=".75"/>
+  <rect x="675" width="90" height="275" fill="url(#fade)"/>
+  <path d="M675 222 L758 139 L841 180 L924 56 H1000" fill="none" stroke="#7797bf" stroke-width="1.8"/>
+  <g fill="#91b1d7"><circle cx="675" cy="222" r="4"/><circle cx="758" cy="139" r="4"/><circle cx="841" cy="180" r="4"/><circle cx="924" cy="56" r="4"/></g>
+  <rect x="44" y="52" width="4" height="160" rx="2" fill="#91b1d7"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="72" font-family="monospace" font-size="15" letter-spacing="3" fill="#9ca9ba">SOFTWARE DEVELOPER / BRAZIL</text>
+    <text x="68" y="145" font-size="73" font-weight="600" letter-spacing="-3" fill="#e6edf3">Nalberth.</text>
+    <text x="72" y="189" font-size="27" fill="#a5bcd8">Backend Developer</text>
+    <text x="72" y="222" font-size="16" letter-spacing=".7" fill="#a0adbd">APIs · Software Architecture · Data</text>
+  </g>
+</svg>
