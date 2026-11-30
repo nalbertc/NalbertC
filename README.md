@@ -51,7 +51,7 @@ Descreva o problema solucionado, as funcionalidades implementadas e as principai
 **Stack:** Node.js · TypeScript · PostgreSQL
 -->
 
-Explore meus [repositórios públicos](https://github.com/NalbertC?tab=repositories) para conhecer meus projetos e estudos.
+Explore meus [repositórios públicos](https://github.com/nalbertc?tab=repositories) para conhecer meus projetos e estudos.
 
 ## Currently Exploring
 
