@@ -62,11 +62,6 @@ Artificial Intelligence · Vector Databases · Software Architecture · Python &
 **Information Systems**  
 Graduação em Sistemas de Informação — Em andamento
 
-## GitHub Activity
-
-[View contributions and activity](https://github.com/NalbertC#contribution-graph)
-
-<!-- O gráfico nativo do GitHub já aparece no perfil. Evitamos duplicá-lo com widgets externos. -->
 
 ---
 
